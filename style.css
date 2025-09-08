@@ -1,0 +1,109 @@
+.cv{
+  width : 48rem;
+  margin-inline:auto;
+  border: 1px solid black;
+  border-radius: 8px;
+  font-family : sans-serif;
+}
+
+.header{
+  align-items:center;
+  display : flex;
+  padding-right : 20px;
+  content-align:center;
+}
+
+.nama{
+  flex-grow:4;
+  padding-block : 12px;
+  background-color : #BABABA;
+  align-items:center;
+  padding-left : 20px;
+}
+
+.nama h1{
+    font-size :25px;
+  }
+
+.gambar{
+  img{
+    border : 1px solid black;
+    margin-top : 10%;
+    margin-right : 10%;
+    width : 150px;
+    height : 200px;
+    border-radius: 8px;
+  }
+}
+
+.info{
+  margin-left : 20px;
+  margin-top : 20px;
+  margin-bottom : 20px;
+}
+
+.m-0 {
+  margin :0;
+}
+
+.m-1 {
+  margin-bottom :1px;
+}
+
+.kontak h5{
+  font-size : 12px;
+  margin-left : 19px;
+  margin-right : 20px;
+}
+
+.skills{
+  border: solid black;
+  border-left-style : none;
+  margin-left : 30px;
+}
+.border-1{
+  border-right-style : solid;
+  margin-left : -8px;
+}
+.border-2 {
+  border-right-style : solid;
+  margin-left : 33px;
+}
+.border-3{
+  border-bottom-style : solid;
+  margin-bottom : -3px;
+  margin-right : 20px;
+  position : fix;
+}
+
+.profile{
+  margin-bottom : 1px;
+}
+
+.edukasi {
+  margin-left : 20px;
+}
+
+.profile {
+  margin-left : 130px;
+  margin-right : 100px;
+}
+.kerja {
+  margin-top : 1px;
+  margin-left : 130px;
+  margin-right : 100px;
+}
+.prestasi {
+  margin-left : 130px;
+  margin-right : 100px;
+}
+
+.pemisah-1{
+  display : flex;
+}
+.pemisah-2{
+  display : flex;
+}
+.pemisah-3{
+  display : flex;
+}
